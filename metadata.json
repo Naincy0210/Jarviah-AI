@@ -1,0 +1,11 @@
+{
+  "name": "Jarvish AI",
+  "description": "AI-powered educational assistant with chat, RAG knowledge base, emotion detection, face recognition, and voice interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
